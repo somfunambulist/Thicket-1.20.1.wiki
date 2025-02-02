@@ -1,4 +1,4 @@
-Welcome to the Thicket-1.20.1 wiki!
+# Welcome to the Thicket-1.20.1 wiki!
 
-#test
+# test
 How does this work

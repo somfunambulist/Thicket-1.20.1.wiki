@@ -3,13 +3,12 @@
 
 Hazel Trees generate very infrequently in Forests, Plains, and along Rivers. Finding your first Hazel Tree might take a while, so make sure to stop and collect saplings when you do.
 
-## Mechanics
-
-### Hazelnuts
+## Hazelnuts
 When Hazel Leaf blocks are destroyed, they have a chance to drop Hazelnuts. Hazelnuts are a low-impact snack that can be crafted into Hazelbutter and Hazelbutter Treats.
 
-### Firemilk Mushrooms
+## Firemilk Mushrooms
+Hazel Logs passively generate Firemilk Mushrooms within a small area. These mushrooms can be used as an alternative to Nether Wart when brewing Awkward Potions.
 
-### Dowsing Rod
+## Dowsing Rod
 
 # Wood Carving

@@ -6,6 +6,7 @@ Hazel Trees generate very infrequently in Forests, Plains, and along Rivers. Fin
 ## Mechanics
 
 ### Hazelnuts
+When Hazel Leaf blocks are destroyed, they have a chance to drop Hazelnuts. Hazelnuts are a low-impact snack that can be crafted into Hazelbutter and Hazelbutter Treats.
 
 ### Firemilk Mushrooms
 
